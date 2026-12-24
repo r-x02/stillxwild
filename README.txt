@@ -42,7 +42,7 @@ This saves WebP copies in `site/images` and points `photos.js` at them.
 
 ## 🌍 Deploy on Netlify
 
-Drag the `site` folder onto [Netlify Drop](https://app.netlify.com/drop).
+Drag the `site` folder onto [Netlify Drop](https://stillxwild.netlify.app/).
 
 If you connect this repo to Netlify instead, set the publish directory to `site` and leave the build command empty. Run the optimizer first and commit `site/images`.
 
